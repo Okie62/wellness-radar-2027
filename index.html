@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Wellness Retreats, Spas &amp; Events Radar</title>
+<meta name="description" content="A running list of wellness and longevity retreats, thermal spas and bathhouses, and sober wellness parties, dances and events, checked weekly.">
+<style>
+:root{--ink:#1d1b19;--mute:#5f5a54;--line:#e6e0d8;--bg:#faf7f2;--card:#fff;--accent:#8a3a1f;--accent2:#5e2a16;--sand:#f1e9dc;--ok:#2f6b3a;--okbg:#eaf0e1;--open:#8a5a12;--openbg:#f7eedc;--warn:#b4381e;--warnbg:#fbece7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent2)}
+.hero{display:none}.hero[data-view="retreats"]{display:flex}
+.hero{position:relative;min-height:60vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#241b17}
+.hero-photos{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr)}
+.hero-photos div{background-size:cover;background-position:center}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.22) 0%,rgba(0,0,0,.78) 100%)}
+.hero .in{position:relative;z-index:2;max-width:1040px;margin:0 auto;padding:72px 20px 36px;width:100%}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.92}
+h1{font-size:clamp(30px,6.4vw,54px);line-height:1.08;margin:8px 0 12px}
+.hero p{margin:0;font-size:18px;max-width:38em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 12px;font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:rgba(250,247,242,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .in{max-width:1040px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding:0 12px}
+nav a{white-space:nowrap;padding:12px 10px;font-size:14px;text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--accent)}
+main{max-width:1040px;margin:0 auto;padding:8px 20px 56px}
+section{padding-top:36px;scroll-margin-top:56px}
+h2{font-size:26px;margin:0 0 14px}
+h3{font-size:17px;margin:0 0 6px}
+p{margin:0 0 10px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.big{font-size:28px;font-weight:700;line-height:1.1}
+.lab{font-size:13px;color:var(--mute);margin-top:4px}
+.note{background:var(--sand);border-left:4px solid var(--accent);border-radius:8px;padding:12px 14px;margin:14px 0;font-size:15px}
+.trips{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}
+.trip{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.trip .ph{display:block;position:relative}
+.trip .ph img{width:100%;height:220px;object-fit:cover;display:block}
+.trip .body{padding:16px 16px 18px;display:flex;flex-direction:column;flex:1}
+.trip .body p.focus{flex:1}
+.trip h3 a{color:var(--ink);text-decoration:none}
+.trip h3 a:hover{color:var(--accent)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 8px}
+.price{display:inline-block;font-size:12.5px;font-weight:650;background:var(--sand);color:var(--accent2);border-radius:999px;padding:4px 10px}
+.price.na{color:var(--mute);font-weight:500}
+.tag{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;border-radius:999px;padding:4px 9px}
+.tag.locked{background:var(--okbg);color:var(--ok)}
+.tag.open{background:var(--openbg);color:var(--open)}
+.tag.new{background:#e6eef7;color:#1f4e79}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:600;margin-top:10px;margin-right:8px;align-self:flex-start}
+.btn:hover{background:var(--accent2)}
+.btn.ghost{background:transparent;color:var(--accent2);border:1px solid var(--line)}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -4px;padding:0 4px}
+table.lst{width:100%;min-width:760px;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14.5px}
+table.lst th,table.lst td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+table.lst th{background:var(--sand);font-size:12.5px;text-transform:uppercase;letter-spacing:.06em}
+.small{font-size:13px;color:var(--mute)}
+footer{background:#241b17;color:#e9e1d6;padding:34px 20px;text-align:center;font-size:14px}
+footer .q{font-size:20px;font-weight:700;color:#fff;margin-bottom:8px}
+footer a{color:#f2c9bd}
+footer .src{max-width:1040px;margin:18px auto 0;text-align:left;font-size:12.5px;opacity:.9}
+.viewbar{background:var(--bg);border-bottom:1px solid var(--line)}
+.viewbar .in{max-width:1040px;margin:0 auto;padding:14px 20px 12px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.viewbar .vl{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.segtoggle{display:inline-flex;background:var(--sand);border:1px solid var(--line);border-radius:999px;padding:4px;gap:2px}
+.segtoggle a{display:inline-block;padding:9px 20px;border-radius:999px;text-decoration:none;font-weight:650;font-size:15px;color:var(--accent2);white-space:nowrap}
+.segtoggle a[aria-selected="true"]{background:var(--accent);color:#fff;box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.segtoggle a:focus-visible{outline:3px solid #d9a58f;outline-offset:2px}
+.view{display:none}
+.view.active{display:block}
+.tl{display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}
+.tlm{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.tlm h3{font-size:15px;margin:0 0 6px}
+.tlm ul{list-style:none;margin:0;padding:0}
+.tlm li{font-size:13.5px;margin:6px 0;padding-left:12px;border-left:3px solid var(--line)}
+.tlm li.c-retreats{border-color:#8a3a1f}.tlm li.c-spas{border-color:#2b6f8a}.tlm li.c-events{border-color:#6b3f8f}
+.tlm li .d{display:block;color:var(--mute);font-size:12.5px}
+.tlm.empty{opacity:.6}
+.legend2{display:flex;gap:16px;flex-wrap:wrap;font-size:13.5px;margin:0 0 12px}
+.legend2 span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+@media (max-width:900px){.trips{grid-template-columns:1fr}.hero{min-height:54vh}.tl{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){main{padding:4px 16px 48px}.hero-photos{grid-template-columns:1fr 1fr}.hero-photos div:nth-child(5){display:none}.trip .ph img{height:190px}.viewbar .in{padding:12px 16px 10px}.segtoggle{width:100%}.segtoggle a{flex:1;text-align:center;padding:10px 6px;font-size:14px}.viewbar .vl{display:none}.tl{grid-template-columns:1fr}}
+@media print{nav,.btn,.viewbar{display:none}.view{display:block}}
+</style>
+</head>
+<body>
+
+<header class="hero hero-retreats" data-view="retreats">
+  <div class="hero-photos" aria-hidden="true">
+    <div style="background-image:url(img/listings/canyon-ranch-longevity8.webp)"></div>
+    <div style="background-image:url(img/listings/reya-palm-springs.webp)"></div>
+    <div style="background-image:url(img/listings/the-ranch-hudson-valley.webp)"></div>
+    <div style="background-image:url(img/listings/sha-mexico.webp)"></div>
+    <div style="background-image:url(img/listings/lanserhof-marbella.webp)"></div>
+  </div>
+  <div class="in">
+    <div class="eyebrow">Wellness radar · Retreats · 9 listings</div>
+    <h1>Wellness Retreats, Spas &amp; Events</h1>
+    <p>Longevity, wellness and meditation retreats, from nearby Oklahoma lodges to destination resorts.</p>
+    <div class="chips"><span class="chip">Canyon Ranch LONGEVITY8™</span><span class="chip">REYA Palm Springs</span><span class="chip">The Ranch Hudson Valley</span><span class="chip">SHA Mexico</span><span class="chip">Lanserhof Marbella</span></div>
+  </div>
+</header>
+<header class="hero hero-spas" data-view="spas">
+  <div class="hero-photos" aria-hidden="true">
+    <div style="background-image:url(img/listings/the-springs-resort-pagosa.webp)"></div>
+    <div style="background-image:url(img/listings/tierra-santa-faena-ny.webp)"></div>
+    <div style="background-image:url(img/listings/alchemy-springs-sf.webp)"></div>
+    <div style="background-image:url(img/listings/basin-glacial-waters.webp)"></div>
+    <div style="background-image:url(img/listings/laugaras-lagoon.webp)"></div>
+  </div>
+  <div class="in">
+    <div class="eyebrow">Wellness radar · Spas &amp; Bathhouses · 9 listings</div>
+    <h1>Wellness Retreats, Spas &amp; Events</h1>
+    <p>Thermal spas, hot springs and social bathhouses, from Oklahoma-drivable Colorado to Iceland and New York.</p>
+    <div class="chips"><span class="chip">The Springs Resort (Soakology)</span><span class="chip">Tierra Santa Healing House (Faena NY)</span><span class="chip">Alchemy Springs</span><span class="chip">BASIN Glacial Waters (Fairmont Lake Louise)</span><span class="chip">Laugarás Lagoon</span></div>
+  </div>
+</header>
+<header class="hero hero-events" data-view="events">
+  <div class="hero-photos" aria-hidden="true">
+    <div style="background-image:url(img/listings/daybreaker-othership-nyc.webp)"></div>
+    <div style="background-image:url(img/listings/othership-socials-nye.webp)"></div>
+    <div style="background-image:url(img/listings/eudemonia-summit-2027.webp)"></div>
+    <div style="background-image:url(img/listings/avalon-dance-odyssey-2027.webp)"></div>
+    <div style="background-image:url(img/listings/ecstatic-dance-festival-uk-2027.webp)"></div>
+  </div>
+  <div class="in">
+    <div class="eyebrow">Wellness radar · Events · 7 listings</div>
+    <h1>Wellness Retreats, Spas &amp; Events</h1>
+    <p>Sober morning dance parties, sauna socials, ecstatic dance festivals and longevity summits.</p>
+    <div class="chips"><span class="chip">Daybreaker Morning Dance Party</span><span class="chip">Othership Sauna Socials &amp; Sober NYE Party</span><span class="chip">Eudēmonia Summit</span><span class="chip">Avalon Dance Odyssey</span><span class="chip">Ecstatic Dance Festival UK</span></div>
+  </div>
+</header>
+
+<div class="viewbar" id="viewbar">
+  <div class="in">
+    <span class="vl" id="viewbar-label">Show</span>
+    <div class="segtoggle" role="tablist" aria-labelledby="viewbar-label">
+      <a href="#retreats" id="tab-retreats" role="tab" aria-selected="true" aria-controls="view-retreats" data-view="retreats">Retreats (9)</a>
+      <a href="#spas" id="tab-spas" role="tab" aria-selected="false" aria-controls="view-spas" data-view="spas">Spas &amp; Bathhouses (9)</a>
+      <a href="#events" id="tab-events" role="tab" aria-selected="false" aria-controls="view-events" data-view="events">Events (7)</a>
+    </div>
+  </div>
+</div>
+
+<nav><div class="in"><a href="#retreats">Retreats</a><a href="#spas">Spas &amp; Bathhouses</a><a href="#events">Events</a><a href="#timeline">2027 timeline</a><a href="#about">About this list</a></div></nav>
+
+<main>
+<section id="glance">
+  <h2>At a glance</h2>
+  <div class="grid">
+    <div class="card"><div class="big">25 listings</div><div class="lab">On the master list, last updated December 14, 2026</div></div>
+    <div class="card"><div class="big">9 retreats</div><div class="lab">Wellness, longevity and meditation retreats</div></div>
+    <div class="card"><div class="big">9 spas</div><div class="lab">Thermal spas, hot springs and bathhouses</div></div>
+    <div class="card"><div class="big">7 events</div><div class="lab">Parties, dances, festivals and summits</div></div>
+  </div>
+  <div class="note"><strong>Nothing here is booked.</strong> This is a research list for family and friends. Dates, prices and descriptions come from operator or press listings as recorded on the master list and can change. Descriptions are the operators' own descriptions, not verified health claims. Check the official site before planning. 7 listings were added in the latest weekly check.</div>
+</section>
+
+<div id="view-retreats" class="view" data-view="retreats">
+<section id="retreats-list">
+  <h2>Retreats</h2>
+  <div class="trips">
+    <article class="trip">
+      <a class="ph" href="listings/canyon-ranch-longevity8.html"><img src="img/listings/canyon-ranch-longevity8.webp" alt="Massage session at Canyon Ranch" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Retreats</span></div>
+        <h3 style="margin-top:8px"><a href="listings/canyon-ranch-longevity8.html">Canyon Ranch LONGEVITY8™</a></h3>
+        <div class="lab">Tucson, AZ, USA</div>
+        <div class="lab">Dates: Jan 17–22 &amp; Feb 21–26, 2027</div>
+        <div class="meta"><span class="price">$22,000 solo / $40,000 couple</span></div>
+        <p class="focus">4–5 day longevity intensive with 18 expert consultations, 15+ diagnostic tests (200+ biomarkers, DEXA, VO2 max, carotid ultrasound), and 3 months of virtual follow-up.</p>
+        <a class="btn" href="listings/canyon-ranch-longevity8.html">Open the Canyon Ranch LONGEVITY8™ page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/reya-palm-springs.html"><img src="img/listings/reya-palm-springs.webp" alt="REYA Palm Springs building with palm trees and desert mountains" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Retreats</span></div>
+        <h3 style="margin-top:8px"><a href="listings/reya-palm-springs.html">REYA Palm Springs</a></h3>
+        <div class="lab">Palm Springs, CA, USA</div>
+        <div class="lab">Dates: Opening Spring 2027</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">32-room wellness hotel featuring dedicated Longevity Suites, a nervous-system recovery suite, and an 8,000 sq ft recovery space with a sound dome.</p>
+        <a class="btn" href="listings/reya-palm-springs.html">Open the REYA Palm Springs page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/the-ranch-hudson-valley.html"><img src="img/listings/the-ranch-hudson-valley.webp" alt="Stretching at The Ranch Hudson Valley" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Retreats</span></div>
+        <h3 style="margin-top:8px"><a href="listings/the-ranch-hudson-valley.html">The Ranch Hudson Valley</a></h3>
+        <div class="lab">Sloatsburg, NY, USA</div>
+        <div class="lab">Dates: Year-round (5-day resets)</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">Regimented 5-day reset on 200 wooded lakefront acres built around ~3 hours of daily hiking, strength work, plant-based meals, windowed sauna, and cold plunges.</p>
+        <a class="btn" href="listings/the-ranch-hudson-valley.html">Open the The Ranch Hudson Valley page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/sha-mexico.html"><img src="img/listings/sha-mexico.webp" alt="Beach loungers and palms at SHA Mexico, Costa Mujeres" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Retreats</span></div>
+        <h3 style="margin-top:8px"><a href="listings/sha-mexico.html">SHA Mexico</a></h3>
+        <div class="lab">Costa Mujeres, Mexico</div>
+        <div class="lab">Dates: Jan 14–18, 2027 &amp; year-round</div>
+        <div class="meta"><span class="price">From $4,400 sharing / $5,700 solo</span></div>
+        <p class="focus">Integrative medical-meets-luxury longevity clinic and coastal resort offering diagnostics, personalized nutrition, and hydrotherapy programs.</p>
+        <a class="btn" href="listings/sha-mexico.html">Open the SHA Mexico page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/lanserhof-marbella.html"><img src="img/listings/lanserhof-marbella.webp" alt="Lanserhof Marbella building exterior" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Retreats</span></div>
+        <h3 style="margin-top:8px"><a href="listings/lanserhof-marbella.html">Lanserhof Marbella</a></h3>
+        <div class="lab">Marbella, Spain</div>
+        <div class="lab">Dates: Opening 2027</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">New 71-room southern European flagship pairing German medical diagnostics and naturopathic protocols with a 1,840 m² spa and movement center.</p>
+        <a class="btn" href="listings/lanserhof-marbella.html">Open the Lanserhof Marbella page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/clinique-la-prairie-amaala.html"><img src="img/listings/clinique-la-prairie-amaala.webp" alt="Photo not available: Clinique La Prairie Health Resort AMAALA" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Retreats</span></div>
+        <h3 style="margin-top:8px"><a href="listings/clinique-la-prairie-amaala.html">Clinique La Prairie Health Resort AMAALA</a></h3>
+        <div class="lab">Triple Bay, Red Sea, Saudi Arabia</div>
+        <div class="lab">Dates: Opening Autumn 2027</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">74-suite longevity resort from the Swiss preventive-medicine pioneer combining regenerative therapies, diagnostics, and tailored nutrition.</p>
+        <a class="btn" href="listings/clinique-la-prairie-amaala.html">Open the Clinique La Prairie Health Resort AMAALA page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/more-life-retreat-key-largo.html"><img src="img/listings/more-life-retreat-key-largo.webp" alt="Infinity pool and palms at sunset, More Life Retreat" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Retreats</span> <span class="tag new">New this week</span></div>
+        <h3 style="margin-top:8px"><a href="listings/more-life-retreat-key-largo.html">More Life Retreat 2027</a></h3>
+        <div class="lab">Key Largo, FL, USA</div>
+        <div class="lab">Dates: Apr 18–23, 2027</div>
+        <div class="meta"><span class="price">$4,697 single / $6,997 couple (launch pricing)</span></div>
+        <p class="focus">Faith-based 5-day longevity reset capped at 100 guests, with Dr. Caroline Leaf and Dr. Austin Lake and lab testing by The Health Institute (operator description).</p>
+        <a class="btn" href="listings/more-life-retreat-key-largo.html">Open the More Life Retreat 2027 page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/embodied-presence-sequoyah.html"><img src="img/listings/embodied-presence-sequoyah.webp" alt="Photo not available: Embodied Presence Meditation &amp; Yoga Retreat" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Retreats</span> <span class="tag new">New this week</span></div>
+        <h3 style="margin-top:8px"><a href="listings/embodied-presence-sequoyah.html">Embodied Presence Meditation &amp; Yoga Retreat</a></h3>
+        <div class="lab">Sequoyah State Park Lodge, Lake Fort Gibson, OK, USA</div>
+        <div class="lab">Dates: Apr 1–4 &amp; Oct 16–19, 2027</div>
+        <div class="meta"><span class="price">Spring: $575 double / $780 private</span></div>
+        <p class="focus">Regional Oklahoma residential retreat of meditation, yoga, and self-inquiry at a lakeside lodge within driving distance of Tulsa, OKC, and NW Arkansas.</p>
+        <a class="btn" href="listings/embodied-presence-sequoyah.html">Open the Embodied Presence Meditation &amp; Yoga Retreat page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/crystal-wellness-at-sea-2027.html"><img src="img/listings/crystal-wellness-at-sea-2027.webp" alt="Crystal cruise ship at sea" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Retreats</span> <span class="tag new">New this week</span></div>
+        <h3 style="margin-top:8px"><a href="listings/crystal-wellness-at-sea-2027.html">Crystal Wellness at Sea® 2027 Retreats</a></h3>
+        <div class="lab">At sea (Fort Lauderdale, New York, Lisbon departures)</div>
+        <div class="lab">Dates: Mar 20–Apr 2, Aug 20–Sep 3, Oct 12–21 &amp; Nov 8–22, 2027</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">Four dedicated luxury voyages with yoga, Pilates, strength training, pickleball, nutrition consults, sound healing, and longevity-science lectures.</p>
+        <a class="btn" href="listings/crystal-wellness-at-sea-2027.html">Open the Crystal Wellness at Sea® 2027 Retreats page</a>
+      </div>
+    </article>
+  </div>
+  <p class="small" style="margin-top:12px">Photos: Canyon Ranch LONGEVITY8™: Canyon Ranch (canyonranch.com); Crystal Wellness at Sea® 2027 Retreats: Crystal (crystalcruises.com); Lanserhof Marbella: Lanserhof, photo by Patrick Graf (lanserhof.com); More Life Retreat 2027: More Life (retreat.morelifemvmt.com); REYA Palm Springs: The New Stays (thenewstays.com); SHA Mexico: SHA Wellness Clinic (shawellness.com); The Ranch Hudson Valley: The Ranch (theranchlife.com). Placeholder shown for: Clinique La Prairie Health Resort AMAALA, Embodied Presence Meditation &amp; Yoga Retreat.</p>
+</section>
+<section id="retreats-table">
+  <h2>At a glance: retreats</h2>
+  <div class="tw"><table class="lst"><thead><tr><th>Name</th><th>Location</th><th>Dates</th><th>Price</th><th>Region</th></tr></thead><tbody>
+<tr><td><a href="listings/canyon-ranch-longevity8.html">Canyon Ranch LONGEVITY8™</a></td><td>Tucson, AZ, USA</td><td>Jan 17–22 &amp; Feb 21–26, 2027</td><td>$22,000 solo / $40,000 couple</td><td>US</td></tr>
+<tr><td><a href="listings/reya-palm-springs.html">REYA Palm Springs</a></td><td>Palm Springs, CA, USA</td><td>Opening Spring 2027</td><td>Not listed</td><td>US</td></tr>
+<tr><td><a href="listings/the-ranch-hudson-valley.html">The Ranch Hudson Valley</a></td><td>Sloatsburg, NY, USA</td><td>Year-round (5-day resets)</td><td>Not listed</td><td>US</td></tr>
+<tr><td><a href="listings/sha-mexico.html">SHA Mexico</a></td><td>Costa Mujeres, Mexico</td><td>Jan 14–18, 2027 &amp; year-round</td><td>From $4,400 sharing / $5,700 solo</td><td>North America</td></tr>
+<tr><td><a href="listings/lanserhof-marbella.html">Lanserhof Marbella</a></td><td>Marbella, Spain</td><td>Opening 2027</td><td>Not listed</td><td>Europe</td></tr>
+<tr><td><a href="listings/clinique-la-prairie-amaala.html">Clinique La Prairie Health Resort AMAALA</a></td><td>Triple Bay, Red Sea, Saudi Arabia</td><td>Opening Autumn 2027</td><td>Not listed</td><td>Middle East</td></tr>
+<tr><td><a href="listings/more-life-retreat-key-largo.html">More Life Retreat 2027</a></td><td>Key Largo, FL, USA</td><td>Apr 18–23, 2027</td><td>$4,697 single / $6,997 couple (launch pricing)</td><td>US</td></tr>
+<tr><td><a href="listings/embodied-presence-sequoyah.html">Embodied Presence Meditation &amp; Yoga Retreat</a></td><td>Sequoyah State Park Lodge, Lake Fort Gibson, OK, USA</td><td>Apr 1–4 &amp; Oct 16–19, 2027</td><td>Spring: $575 double / $780 private</td><td>US</td></tr>
+<tr><td><a href="listings/crystal-wellness-at-sea-2027.html">Crystal Wellness at Sea® 2027 Retreats</a></td><td>At sea (Fort Lauderdale, New York, Lisbon departures)</td><td>Mar 20–Apr 2, Aug 20–Sep 3, Oct 12–21 &amp; Nov 8–22, 2027</td><td>Not listed</td><td>North America</td></tr>
+  </tbody></table></div>
+</section>
+</div>
+<div id="view-spas" class="view" data-view="spas">
+<section id="spas-list">
+  <h2>Spas &amp; Bathhouses</h2>
+  <div class="trips">
+    <article class="trip">
+      <a class="ph" href="listings/the-springs-resort-pagosa.html"><img src="img/listings/the-springs-resort-pagosa.webp" alt="Geothermal soaking pools at The Springs Resort, Pagosa Springs" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Spas &amp; Bathhouses</span></div>
+        <h3 style="margin-top:8px"><a href="listings/the-springs-resort-pagosa.html">The Springs Resort (Soakology)</a></h3>
+        <div class="lab">Pagosa Springs, CO, USA</div>
+        <div class="lab">Dates: Year-round</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">50+ geothermal mineral pools (35–112°F) with a San Juan River cold-plunge platform, Contrast Falls, guided contrast circuits, and a mountain-view salt sauna.</p>
+        <a class="btn" href="listings/the-springs-resort-pagosa.html">Open the The Springs Resort (Soakology) page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/tierra-santa-faena-ny.html"><img src="img/listings/tierra-santa-faena-ny.webp" alt="Sauna at Tierra Santa Healing House, Faena New York" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Spas &amp; Bathhouses</span></div>
+        <h3 style="margin-top:8px"><a href="listings/tierra-santa-faena-ny.html">Tierra Santa Healing House (Faena NY)</a></h3>
+        <div class="lab">West Chelsea, New York, NY, USA</div>
+        <div class="lab">Dates: Year-round (non-guest reservations)</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">17,000 sq ft underground city bathhouse featuring a hammam, dry and infrared saunas, steam room, thermal pool, saltwater pool, and cold plunge.</p>
+        <a class="btn" href="listings/tierra-santa-faena-ny.html">Open the Tierra Santa Healing House (Faena NY) page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/alchemy-springs-sf.html"><img src="img/listings/alchemy-springs-sf.webp" alt="Sauna garden session at Alchemy Springs, San Francisco" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Spas &amp; Bathhouses</span></div>
+        <h3 style="margin-top:8px"><a href="listings/alchemy-springs-sf.html">Alchemy Springs</a></h3>
+        <div class="lab">San Francisco, CA, USA</div>
+        <div class="lab">Dates: Year-round + weekly socials</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">Lower Nob Hill urban social spa with a Sauna Garden, cold plunge tubs, gong baths, acroyoga jams, and herbal tea pop-ups.</p>
+        <a class="btn" href="listings/alchemy-springs-sf.html">Open the Alchemy Springs page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/basin-glacial-waters.html"><img src="img/listings/basin-glacial-waters.webp" alt="Outdoor thermal pool at BASIN Glacial Waters, Fairmont Chateau Lake Louise" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Spas &amp; Bathhouses</span></div>
+        <h3 style="margin-top:8px"><a href="listings/basin-glacial-waters.html">BASIN Glacial Waters (Fairmont Lake Louise)</a></h3>
+        <div class="lab">Banff National Park, AB, Canada</div>
+        <div class="lab">Dates: Year-round (hotel guests)</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">Adults-only, phone-free glacier-fed thermal bathhouse with indoor/outdoor pools, Aufguss saunas, Himalayan salt room, and hammam facing Victoria Glacier.</p>
+        <a class="btn" href="listings/basin-glacial-waters.html">Open the BASIN Glacial Waters (Fairmont Lake Louise) page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/laugaras-lagoon.html"><img src="img/listings/laugaras-lagoon.webp" alt="Bather in the geothermal water at Laugarás Lagoon, Iceland" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Spas &amp; Bathhouses</span></div>
+        <h3 style="margin-top:8px"><a href="listings/laugaras-lagoon.html">Laugarás Lagoon</a></h3>
+        <div class="lab">Golden Circle, Iceland</div>
+        <div class="lab">Dates: Year-round (day entry)</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">Two-level geothermal lagoon (37–39°C) joined under a 6.6m waterfall with a 5–10°C Hvítá river cold plunge, ~80 minutes from Reykjavík.</p>
+        <a class="btn" href="listings/laugaras-lagoon.html">Open the Laugarás Lagoon page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/amanvari-baja.html"><img src="img/listings/amanvari-baja.webp" alt="Amanvari resort, East Cape, Baja California Sur" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Spas &amp; Bathhouses</span></div>
+        <h3 style="margin-top:8px"><a href="listings/amanvari-baja.html">Amanvari (Temazcal &amp; Hydrotherapy)</a></h3>
+        <div class="lab">East Cape, Baja California Sur, Mexico</div>
+        <div class="lab">Dates: Year-round (opened Aug 2026)</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">660 m² spa centered on a contemporary Mesoamerican temazcal sweat lodge alongside a banya and hammam in two hydrotherapy houses.</p>
+        <a class="btn" href="listings/amanvari-baja.html">Open the Amanvari (Temazcal &amp; Hydrotherapy) page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/elysian-nordic-spa.html"><img src="img/listings/elysian-nordic-spa.webp" alt="Sauna at Elysian Nordic Spa" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Spas &amp; Bathhouses</span> <span class="tag new">New this week</span></div>
+        <h3 style="margin-top:8px"><a href="listings/elysian-nordic-spa.html">Elysian Nordic Spa</a></h3>
+        <div class="lab">Pocono Mountains, PA, USA</div>
+        <div class="lab">Dates: Opening Spring 2027</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">$65M adults-only Nordic spa on 32 forested acres with 11 open-air hydrothermal baths, 14 outdoor thermal experiences, and a 40,000 sq ft lodge (announced Dec 7, 2026).</p>
+        <a class="btn" href="listings/elysian-nordic-spa.html">Open the Elysian Nordic Spa page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/furoya-nyc.html"><img src="img/listings/furoya-nyc.webp" alt="Photo not available: Furoya" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Spas &amp; Bathhouses</span> <span class="tag new">New this week</span></div>
+        <h3 style="margin-top:8px"><a href="listings/furoya-nyc.html">Furoya</a></h3>
+        <div class="lab">65 W 13th St, Greenwich Village, New York, NY, USA</div>
+        <div class="lab">Dates: Opened Dec 12, 2026</div>
+        <div class="meta"><span class="price">$65 off-peak / $75 peak per 90-min session (+tax)</span></div>
+        <p class="focus">Silent Japanese-style bathhouse with sauna, cold plunge, 104°F warm bath, and guided &#x27;Totonou&#x27; contrast-therapy circuit; talking only in a lounge.</p>
+        <a class="btn" href="listings/furoya-nyc.html">Open the Furoya page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/grotto-baths-wynwood.html"><img src="img/listings/grotto-baths-wynwood.webp" alt="Thermal pool at Grotto Baths, Wynwood, Miami" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Spas &amp; Bathhouses</span> <span class="tag new">New this week</span></div>
+        <h3 style="margin-top:8px"><a href="listings/grotto-baths-wynwood.html">Grotto Baths Wynwood</a></h3>
+        <div class="lab">325 NW 28th St, Wynwood, Miami, FL, USA</div>
+        <div class="lab">Dates: Opened Dec 1, 2026 (day passes from Dec 7)</div>
+        <div class="meta"><span class="price">From $65 (per SaunaNews)</span></div>
+        <p class="focus">Social bathhouse combining sauna, pools, steam, and a café, blending Brazilian modernism with Austrian bathing rituals.</p>
+        <a class="btn" href="listings/grotto-baths-wynwood.html">Open the Grotto Baths Wynwood page</a>
+      </div>
+    </article>
+  </div>
+  <p class="small" style="margin-top:12px">Photos: Alchemy Springs: Alchemy Springs (alchemysprings.com); Amanvari (Temazcal &amp; Hydrotherapy): Aman (aman.com); BASIN Glacial Waters (Fairmont Lake Louise): Fairmont Chateau Lake Louise (fairmont.com); Elysian Nordic Spa: Elysian Nordic Spa (elysiannordicspa.com); Grotto Baths Wynwood: Grotto Baths (grottobaths.com); Laugarás Lagoon: Laugarás Lagoon (laugaraslagoon.is); The Springs Resort (Soakology): The Springs Resort (pagosahotsprings.com); Tierra Santa Healing House (Faena NY): Faena New York (faena.com). Placeholder shown for: Furoya.</p>
+</section>
+<section id="spas-table">
+  <h2>At a glance: spas &amp; bathhouses</h2>
+  <div class="tw"><table class="lst"><thead><tr><th>Name</th><th>Location</th><th>Dates</th><th>Price</th><th>Region</th></tr></thead><tbody>
+<tr><td><a href="listings/the-springs-resort-pagosa.html">The Springs Resort (Soakology)</a></td><td>Pagosa Springs, CO, USA</td><td>Year-round</td><td>Not listed</td><td>US</td></tr>
+<tr><td><a href="listings/tierra-santa-faena-ny.html">Tierra Santa Healing House (Faena NY)</a></td><td>West Chelsea, New York, NY, USA</td><td>Year-round (non-guest reservations)</td><td>Not listed</td><td>US</td></tr>
+<tr><td><a href="listings/alchemy-springs-sf.html">Alchemy Springs</a></td><td>San Francisco, CA, USA</td><td>Year-round + weekly socials</td><td>Not listed</td><td>US</td></tr>
+<tr><td><a href="listings/basin-glacial-waters.html">BASIN Glacial Waters (Fairmont Lake Louise)</a></td><td>Banff National Park, AB, Canada</td><td>Year-round (hotel guests)</td><td>Not listed</td><td>North America</td></tr>
+<tr><td><a href="listings/laugaras-lagoon.html">Laugarás Lagoon</a></td><td>Golden Circle, Iceland</td><td>Year-round (day entry)</td><td>Not listed</td><td>Europe</td></tr>
+<tr><td><a href="listings/amanvari-baja.html">Amanvari (Temazcal &amp; Hydrotherapy)</a></td><td>East Cape, Baja California Sur, Mexico</td><td>Year-round (opened Aug 2026)</td><td>Not listed</td><td>North America</td></tr>
+<tr><td><a href="listings/elysian-nordic-spa.html">Elysian Nordic Spa</a></td><td>Pocono Mountains, PA, USA</td><td>Opening Spring 2027</td><td>Not listed</td><td>US</td></tr>
+<tr><td><a href="listings/furoya-nyc.html">Furoya</a></td><td>65 W 13th St, Greenwich Village, New York, NY, USA</td><td>Opened Dec 12, 2026</td><td>$65 off-peak / $75 peak per 90-min session (+tax)</td><td>US</td></tr>
+<tr><td><a href="listings/grotto-baths-wynwood.html">Grotto Baths Wynwood</a></td><td>325 NW 28th St, Wynwood, Miami, FL, USA</td><td>Opened Dec 1, 2026 (day passes from Dec 7)</td><td>From $65 (per SaunaNews)</td><td>US</td></tr>
+  </tbody></table></div>
+</section>
+</div>
+<div id="view-events" class="view" data-view="events">
+<section id="events-list">
+  <h2>Parties, dances &amp; events</h2>
+  <div class="trips">
+    <article class="trip">
+      <a class="ph" href="listings/daybreaker-othership-nyc.html"><img src="img/listings/daybreaker-othership-nyc.webp" alt="Daybreaker morning dance party crowd" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Events</span></div>
+        <h3 style="margin-top:8px"><a href="listings/daybreaker-othership-nyc.html">Daybreaker Morning Dance Party</a></h3>
+        <div class="lab">Othership NYC, Manhattan, NY, USA</div>
+        <div class="lab">Dates: Feb 20, 2027 (6:30–9:00 AM ET)</div>
+        <div class="meta"><span class="price">$45</span></div>
+        <p class="focus">Sober morning dance party combining yoga warm-ups, live DJ sets, coffee, and healthy bites inside Othership NYC.</p>
+        <a class="btn" href="listings/daybreaker-othership-nyc.html">Open the Daybreaker Morning Dance Party page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/othership-socials-nye.html"><img src="img/listings/othership-socials-nye.webp" alt="Guests in an Othership sauna" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Events</span></div>
+        <h3 style="margin-top:8px"><a href="listings/othership-socials-nye.html">Othership Sauna Socials &amp; Sober NYE Party</a></h3>
+        <div class="lab">NYC (Flatiron &amp; Williamsburg) &amp; Toronto</div>
+        <div class="lab">Dates: Dec 2026 – ongoing weekly</div>
+        <div class="meta"><span class="price">Varies by event</span></div>
+        <p class="focus">Social bathhouse hosting sober DJ New Year&#x27;s parties, guided Friend[ship] sauna/ice-bath socials, breathwork free flows, and candlelit restorative nights.</p>
+        <a class="btn" href="listings/othership-socials-nye.html">Open the Othership Sauna Socials &amp; Sober NYE Party page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/eudemonia-summit-2027.html"><img src="img/listings/eudemonia-summit-2027.webp" alt="Eudēmonia Summit" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Events</span></div>
+        <h3 style="margin-top:8px"><a href="listings/eudemonia-summit-2027.html">Eudēmonia Summit</a></h3>
+        <div class="lab">West Palm Beach, FL, USA</div>
+        <div class="lab">Dates: Nov 11–14, 2027</div>
+        <div class="meta"><span class="price">Tickets coming soon</span></div>
+        <p class="focus">Four-day longevity, biohacking, hormone health, and wellbeing summit with 200+ experts, 300+ talks, and 220+ wellness brands.</p>
+        <a class="btn" href="listings/eudemonia-summit-2027.html">Open the Eudēmonia Summit page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/avalon-dance-odyssey-2027.html"><img src="img/listings/avalon-dance-odyssey-2027.webp" alt="Glastonbury Tor, Somerset" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Events</span></div>
+        <h3 style="margin-top:8px"><a href="listings/avalon-dance-odyssey-2027.html">Avalon Dance Odyssey</a></h3>
+        <div class="lab">Glastonbury, Somerset, UK</div>
+        <div class="lab">Dates: Jun 17–21, 2027</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">Five-day sober ecstatic dance gathering (250–300 guests) with somatic movement workshops, sauna, massage, and a summer solstice sunrise dance.</p><div class="lab">Pictured: Glastonbury Tor, Somerset (the event&#x27;s town), not the event itself</div>
+        <a class="btn" href="listings/avalon-dance-odyssey-2027.html">Open the Avalon Dance Odyssey page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/ecstatic-dance-festival-uk-2027.html"><img src="img/listings/ecstatic-dance-festival-uk-2027.webp" alt="Dancers at an Ecstatic Dance Festival" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Events</span></div>
+        <h3 style="margin-top:8px"><a href="listings/ecstatic-dance-festival-uk-2027.html">Ecstatic Dance Festival UK</a></h3>
+        <div class="lab">Gillingham, North Dorset, UK</div>
+        <div class="lab">Dates: Jul 21–25, 2027</div>
+        <div class="meta"><span class="price">£240 weekend / £380–£460 full</span></div>
+        <p class="focus">Alcohol- and phone-free 5-day movement festival on 18 acres with daily ecstatic dance, live band, cacao, breathwork, and daily sauna and cold plunge.</p>
+        <a class="btn" href="listings/ecstatic-dance-festival-uk-2027.html">Open the Ecstatic Dance Festival UK page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/ecstatic-dance-summer-nl-2027.html"><img src="img/listings/ecstatic-dance-summer-nl-2027.webp" alt="Photo not available: Ecstatic Dance Festival Summer Edition" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Events</span></div>
+        <h3 style="margin-top:8px"><a href="listings/ecstatic-dance-summer-nl-2027.html">Ecstatic Dance Festival Summer Edition</a></h3>
+        <div class="lab">Kasteel de Berckt, Baarlo, Netherlands</div>
+        <div class="lab">Dates: Jul 13–18, 2027</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">Six-day alcohol-free ecstatic dance and wellness gathering at a historic Dutch castle with up to two daily dances, live concerts, saunas, and jacuzzis.</p>
+        <a class="btn" href="listings/ecstatic-dance-summer-nl-2027.html">Open the Ecstatic Dance Festival Summer Edition page</a>
+      </div>
+    </article>
+    <article class="trip">
+      <a class="ph" href="listings/kayan-wellness-festival-2027.html"><img src="img/listings/kayan-wellness-festival-2027.webp" alt="Night amphitheatre at Kayan Wellness Festival" loading="lazy"></a>
+      <div class="body">
+        <div><span class="tag locked">Events</span> <span class="tag new">New this week</span></div>
+        <h3 style="margin-top:8px"><a href="listings/kayan-wellness-festival-2027.html">Kayan Wellness Festival 2027</a></h3>
+        <div class="lab">Fahid Island, Abu Dhabi, UAE</div>
+        <div class="lab">Dates: Jan 29–31, 2027</div>
+        <div class="meta"><span class="price na">Not listed</span></div>
+        <p class="focus">Three-day festival (third edition) billed as the region&#x27;s largest, with global speakers, wellness practices, music, and community experiences.</p>
+        <a class="btn" href="listings/kayan-wellness-festival-2027.html">Open the Kayan Wellness Festival 2027 page</a>
+      </div>
+    </article>
+  </div>
+  <p class="small" style="margin-top:12px">Photos: Avalon Dance Odyssey: Jim Champion, CC BY-SA 3.0, Wikimedia Commons; Daybreaker Morning Dance Party: Daybreaker (daybreaker.com); Ecstatic Dance Festival UK: Ecstatic Dance London (ecstaticdancelondon.com); Eudēmonia Summit: Eudēmonia Summit (eudemonia.net); Kayan Wellness Festival 2027: Kayan Wellness Festival (kayanwellnessfestival.com); Othership Sauna Socials &amp; Sober NYE Party: Othership (othership.us). Placeholder shown for: Ecstatic Dance Festival Summer Edition.</p>
+</section>
+<section id="events-table">
+  <h2>At a glance: events</h2>
+  <div class="tw"><table class="lst"><thead><tr><th>Name</th><th>Location</th><th>Dates</th><th>Price</th><th>Region</th></tr></thead><tbody>
+<tr><td><a href="listings/daybreaker-othership-nyc.html">Daybreaker Morning Dance Party</a></td><td>Othership NYC, Manhattan, NY, USA</td><td>Feb 20, 2027 (6:30–9:00 AM ET)</td><td>$45</td><td>US</td></tr>
+<tr><td><a href="listings/othership-socials-nye.html">Othership Sauna Socials &amp; Sober NYE Party</a></td><td>NYC (Flatiron &amp; Williamsburg) &amp; Toronto</td><td>Dec 2026 – ongoing weekly</td><td>Varies by event</td><td>North America</td></tr>
+<tr><td><a href="listings/eudemonia-summit-2027.html">Eudēmonia Summit</a></td><td>West Palm Beach, FL, USA</td><td>Nov 11–14, 2027</td><td>Tickets coming soon</td><td>US</td></tr>
+<tr><td><a href="listings/avalon-dance-odyssey-2027.html">Avalon Dance Odyssey</a></td><td>Glastonbury, Somerset, UK</td><td>Jun 17–21, 2027</td><td>Not listed</td><td>Europe</td></tr>
+<tr><td><a href="listings/ecstatic-dance-festival-uk-2027.html">Ecstatic Dance Festival UK</a></td><td>Gillingham, North Dorset, UK</td><td>Jul 21–25, 2027</td><td>£240 weekend / £380–£460 full</td><td>Europe</td></tr>
+<tr><td><a href="listings/ecstatic-dance-summer-nl-2027.html">Ecstatic Dance Festival Summer Edition</a></td><td>Kasteel de Berckt, Baarlo, Netherlands</td><td>Jul 13–18, 2027</td><td>Not listed</td><td>Europe</td></tr>
+<tr><td><a href="listings/kayan-wellness-festival-2027.html">Kayan Wellness Festival 2027</a></td><td>Fahid Island, Abu Dhabi, UAE</td><td>Jan 29–31, 2027</td><td>Not listed</td><td>Middle East</td></tr>
+  </tbody></table></div>
+</section>
+</div>
+
+<section id="timeline">
+  <h2>2027 timeline</h2>
+  <p>Listings with specific 2027 dates, placed in each month they run. A listing that spans months appears in each one.</p>
+  <div class="legend2"><span style="--c:#8a3a1f">Retreats</span><span style="--c:#2b6f8a">Spas &amp; Bathhouses</span><span style="--c:#6b3f8f">Events</span></div>
+  <div class="tl">
+    <div class="tlm"><h3>January 2027</h3><ul><li class="c-retreats"><a href="listings/sha-mexico.html">SHA Mexico</a><span class="d">Jan 14–18, 2027 &amp; year-round</span></li><li class="c-retreats"><a href="listings/canyon-ranch-longevity8.html">Canyon Ranch LONGEVITY8™</a><span class="d">Jan 17–22 &amp; Feb 21–26, 2027</span></li><li class="c-events"><a href="listings/kayan-wellness-festival-2027.html">Kayan Wellness Festival 2027</a><span class="d">Jan 29–31, 2027</span></li></ul></div>
+<div class="tlm"><h3>February 2027</h3><ul><li class="c-events"><a href="listings/daybreaker-othership-nyc.html">Daybreaker Morning Dance Party</a><span class="d">Feb 20, 2027 (6:30–9:00 AM ET)</span></li><li class="c-retreats"><a href="listings/canyon-ranch-longevity8.html">Canyon Ranch LONGEVITY8™</a><span class="d">Jan 17–22 &amp; Feb 21–26, 2027</span></li></ul></div>
+<div class="tlm"><h3>March 2027</h3><ul><li class="c-retreats"><a href="listings/crystal-wellness-at-sea-2027.html">Crystal Wellness at Sea® 2027 Retreats</a><span class="d">Mar 20–Apr 2, Aug 20–Sep 3, Oct 12–21 &amp; Nov 8–22, 2027</span></li></ul></div>
+<div class="tlm"><h3>April 2027</h3><ul><li class="c-retreats"><a href="listings/crystal-wellness-at-sea-2027.html">Crystal Wellness at Sea® 2027 Retreats</a><span class="d">Mar 20–Apr 2, Aug 20–Sep 3, Oct 12–21 &amp; Nov 8–22, 2027</span></li><li class="c-retreats"><a href="listings/embodied-presence-sequoyah.html">Embodied Presence Meditation &amp; Yoga Retreat</a><span class="d">Apr 1–4 &amp; Oct 16–19, 2027</span></li><li class="c-retreats"><a href="listings/more-life-retreat-key-largo.html">More Life Retreat 2027</a><span class="d">Apr 18–23, 2027</span></li></ul></div>
+<div class="tlm empty"><h3>May 2027</h3><ul><li class=small>No dated listings</li></ul></div>
+<div class="tlm"><h3>June 2027</h3><ul><li class="c-events"><a href="listings/avalon-dance-odyssey-2027.html">Avalon Dance Odyssey</a><span class="d">Jun 17–21, 2027</span></li></ul></div>
+<div class="tlm"><h3>July 2027</h3><ul><li class="c-events"><a href="listings/ecstatic-dance-summer-nl-2027.html">Ecstatic Dance Festival Summer Edition</a><span class="d">Jul 13–18, 2027</span></li><li class="c-events"><a href="listings/ecstatic-dance-festival-uk-2027.html">Ecstatic Dance Festival UK</a><span class="d">Jul 21–25, 2027</span></li></ul></div>
+<div class="tlm"><h3>August 2027</h3><ul><li class="c-retreats"><a href="listings/crystal-wellness-at-sea-2027.html">Crystal Wellness at Sea® 2027 Retreats</a><span class="d">Mar 20–Apr 2, Aug 20–Sep 3, Oct 12–21 &amp; Nov 8–22, 2027</span></li></ul></div>
+<div class="tlm"><h3>September 2027</h3><ul><li class="c-retreats"><a href="listings/crystal-wellness-at-sea-2027.html">Crystal Wellness at Sea® 2027 Retreats</a><span class="d">Mar 20–Apr 2, Aug 20–Sep 3, Oct 12–21 &amp; Nov 8–22, 2027</span></li></ul></div>
+<div class="tlm"><h3>October 2027</h3><ul><li class="c-retreats"><a href="listings/crystal-wellness-at-sea-2027.html">Crystal Wellness at Sea® 2027 Retreats</a><span class="d">Mar 20–Apr 2, Aug 20–Sep 3, Oct 12–21 &amp; Nov 8–22, 2027</span></li><li class="c-retreats"><a href="listings/embodied-presence-sequoyah.html">Embodied Presence Meditation &amp; Yoga Retreat</a><span class="d">Apr 1–4 &amp; Oct 16–19, 2027</span></li></ul></div>
+<div class="tlm"><h3>November 2027</h3><ul><li class="c-retreats"><a href="listings/crystal-wellness-at-sea-2027.html">Crystal Wellness at Sea® 2027 Retreats</a><span class="d">Mar 20–Apr 2, Aug 20–Sep 3, Oct 12–21 &amp; Nov 8–22, 2027</span></li><li class="c-events"><a href="listings/eudemonia-summit-2027.html">Eudēmonia Summit</a><span class="d">Nov 11–14, 2027</span></li></ul></div>
+<div class="tlm empty"><h3>December 2027</h3><ul><li class=small>No dated listings</li></ul></div>
+  </div>
+  <p class="small" style="margin-top:12px">Year-round, weekly, season-only or undated listings not placed on the timeline: <a href="listings/reya-palm-springs.html">REYA Palm Springs</a> (Opening Spring 2027); <a href="listings/the-ranch-hudson-valley.html">The Ranch Hudson Valley</a> (Year-round (5-day resets)); <a href="listings/lanserhof-marbella.html">Lanserhof Marbella</a> (Opening 2027); <a href="listings/clinique-la-prairie-amaala.html">Clinique La Prairie Health Resort AMAALA</a> (Opening Autumn 2027); <a href="listings/the-springs-resort-pagosa.html">The Springs Resort (Soakology)</a> (Year-round); <a href="listings/tierra-santa-faena-ny.html">Tierra Santa Healing House (Faena NY)</a> (Year-round (non-guest reservations)); <a href="listings/alchemy-springs-sf.html">Alchemy Springs</a> (Year-round + weekly socials); <a href="listings/basin-glacial-waters.html">BASIN Glacial Waters (Fairmont Lake Louise)</a> (Year-round (hotel guests)); <a href="listings/laugaras-lagoon.html">Laugarás Lagoon</a> (Year-round (day entry)); <a href="listings/amanvari-baja.html">Amanvari (Temazcal &amp; Hydrotherapy)</a> (Year-round (opened Aug 2026)); <a href="listings/othership-socials-nye.html">Othership Sauna Socials &amp; Sober NYE Party</a> (Dec 2026 – ongoing weekly); <a href="listings/elysian-nordic-spa.html">Elysian Nordic Spa</a> (Opening Spring 2027); <a href="listings/furoya-nyc.html">Furoya</a> (Opened Dec 12, 2026); <a href="listings/grotto-baths-wynwood.html">Grotto Baths Wynwood</a> (Opened Dec 1, 2026 (day passes from Dec 7)).</p>
+</section>
+
+<section id="about">
+  <h2>About this list</h2>
+  <p>Last updated December 14, 2026. Listings are checked weekly for new retreats, spas and events.</p>
+  <p class="small">Regions on the list: Europe, Middle East, North America, US. Prices are shown as published; "Not listed" means no price was recorded.</p>
+</section>
+</main>
+
+<footer>
+  <div class="q">Questions: ask Jay</div>
+  <div>Last updated December 14, 2026. Listings are checked weekly. Details can change; nothing here is booked.</div>
+  <div class="src">Shared with family and friends. Dates, prices and descriptions are from operator or press listings; descriptions are operator descriptions, not verified health claims.</div>
+</footer>
+
+<script>
+/* Category switch: Retreats | Spas & Bathhouses | Events. View chosen by hash (#spas, #events, or #spas-list etc.), default Retreats. */
+(function(){
+  var views=['retreats','spas','events'];
+  function wanted(){
+    var h=(location.hash||'').replace('#','');
+    for(var i=0;i<views.length;i++){ if(h===views[i]||h.indexOf(views[i]+'-')===0) return views[i]; }
+    var q=new URLSearchParams(location.search).get('view');
+    return views.indexOf(q)>=0?q:'retreats';
+  }
+  function apply(scroll){
+    var v=wanted();
+    views.forEach(function(s){
+      var on=s===v;
+      document.querySelectorAll('[data-view="'+s+'"]').forEach(function(el){
+        if(el.classList.contains('hero')||el.classList.contains('view')) el.style.display=on?(el.classList.contains('hero')?'flex':'block'):'none';
+      });
+      document.getElementById('tab-'+s).setAttribute('aria-selected',String(on));
+    });
+    if(scroll){
+      var h=location.hash;
+      if(h&&views.indexOf(h.replace('#',''))<0){var el=null;try{el=document.querySelector(h)}catch(e){}if(el){el.scrollIntoView();return;}}
+      window.scrollTo(0,0);
+    }
+  }
+  document.querySelectorAll('.segtoggle a').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();history.pushState(null,'',location.pathname+'#'+a.getAttribute('data-view'));apply(true);});
+  });
+  window.addEventListener('hashchange',function(){apply(true)});
+  window.addEventListener('popstate',function(){apply(true)});
+  apply(false);
+  if(location.hash){var el=null;try{el=document.querySelector(location.hash)}catch(e){}if(el&&views.indexOf(location.hash.replace('#',''))<0)setTimeout(function(){el.scrollIntoView()},50);}
+})();
+</script>
+</body>
+</html>
