@@ -256,7 +256,7 @@ def main():
         if it.get('status') == 'New': tags += ' <span class="tag new">New this week</span>'
         cap = f'<div class="lab">{E(im["caption"])}</div>' if im['caption'] else ''
         return f'''    <article class="trip">
-      <a class="ph" href="listings/{k}.html"><img src="img/listings/{k}.webp" alt="{E(im['alt'])}" loading="lazy"></a>
+      <a class="ph" href="listings/{k}.html"><img src="img/listings/{k}.webp" alt="{E(im['alt'])}"></a>
       <div class="body">
         <div>{tags}</div>
         <h3 style="margin-top:8px"><a href="listings/{k}.html">{E(it['name'])}</a></h3>
