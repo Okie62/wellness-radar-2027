@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-28",
   "timezone": "America/Chicago",
   "items": [
     {
@@ -247,7 +247,7 @@
       "focus": "Faith-based 5-day longevity reset capped at 100 guests, with Dr. Caroline Leaf and Dr. Austin Lake and lab testing by The Health Institute (operator description).",
       "url": "https://retreat.morelifemvmt.com/",
       "dateAdded": "2026-12-14",
-      "status": "New"
+      "status": "Tracked"
     },
     {
       "id": "embodied-presence-sequoyah",
@@ -260,7 +260,7 @@
       "focus": "Regional Oklahoma residential retreat of meditation, yoga, and self-inquiry at a lakeside lodge within driving distance of Tulsa, OKC, and NW Arkansas.",
       "url": "https://www.personaltransformation.com/meditation_yoga_retreats.html",
       "dateAdded": "2026-12-14",
-      "status": "New"
+      "status": "Tracked"
     },
     {
       "id": "crystal-wellness-at-sea-2027",
@@ -273,7 +273,7 @@
       "focus": "Four dedicated luxury voyages with yoga, Pilates, strength training, pickleball, nutrition consults, sound healing, and longevity-science lectures.",
       "url": "https://www.crystalcruises.com/press/crystal-announces-four-wellness-at-sea-retreats-2027",
       "dateAdded": "2026-12-14",
-      "status": "New"
+      "status": "Tracked"
     },
     {
       "id": "elysian-nordic-spa",
@@ -286,7 +286,7 @@
       "focus": "$65M adults-only Nordic spa on 32 forested acres with 11 open-air hydrothermal baths, 14 outdoor thermal experiences, and a 40,000 sq ft lodge (announced Dec 7, 2026).",
       "url": "https://elysiannordicspa.com/",
       "dateAdded": "2026-12-14",
-      "status": "New"
+      "status": "Tracked"
     },
     {
       "id": "furoya-nyc",
@@ -299,7 +299,7 @@
       "focus": "Silent Japanese-style bathhouse with sauna, cold plunge, 104°F warm bath, and guided 'Totonou' contrast-therapy circuit; talking only in a lounge.",
       "url": "https://furoya.us/",
       "dateAdded": "2026-12-14",
-      "status": "New"
+      "status": "Tracked"
     },
     {
       "id": "grotto-baths-wynwood",
@@ -312,7 +312,7 @@
       "focus": "Social bathhouse combining sauna, pools, steam, and a café, blending Brazilian modernism with Austrian bathing rituals.",
       "url": "https://www.grottobaths.com/",
       "dateAdded": "2026-12-14",
-      "status": "New"
+      "status": "Tracked"
     },
     {
       "id": "kayan-wellness-festival-2027",
@@ -325,6 +325,149 @@
       "focus": "Three-day festival (third edition) billed as the region's largest, with global speakers, wellness practices, music, and community experiences.",
       "url": "https://kayanwellnessfestival.com/",
       "dateAdded": "2026-12-14",
+      "status": "Tracked"
+    },
+    {
+      "id": "atzaro-ibiza-longevity-2027",
+      "name": "Atzaró Agroturismo Hotel — Longevity Stays",
+      "category": "Retreats",
+      "region": "Europe",
+      "location": "Santa Eulalia, Ibiza, Spain",
+      "dates": "Reopening Mar 13, 2027 (seasonal stays)",
+      "priceRange": "Not listed",
+      "focus": "Personalized longevity stays on a 13-hectare Ibiza orange-farm estate, described by the hotel as starting with a consultation and 3D body scan to tailor movement, nutrition, 43m pool, sauna, hammam, cold plunge, and spa programs.",
+      "url": "https://atzaro.com/spa/",
+      "dateAdded": "2026-12-21",
+      "status": "Tracked"
+    },
+    {
+      "id": "mailena-loreto-2027",
+      "name": "Mailena Wellness Resort",
+      "category": "Retreats",
+      "region": "North America",
+      "location": "Loreto, Baja California Sur, Mexico",
+      "dates": "Opening early 2027 (press reports Feb 2027)",
+      "priceRange": "Not listed",
+      "focus": "Planned 96-room adults-only wellness resort within the 741-acre Danzante Bay community on the Sea of Cortez, billed as Loreto's first adults-only wellness resort with personalized longevity and restorative programs.",
+      "url": "https://mailenawellnessresort.com/",
+      "dateAdded": "2026-12-21",
+      "status": "Tracked"
+    },
+    {
+      "id": "strom-nordic-spa-seattle",
+      "name": "Strøm Nordic Spa — St. Edward Park",
+      "category": "Spas & Bathhouses",
+      "region": "US",
+      "location": "Kenmore, WA, USA (Lake Washington, near Seattle)",
+      "dates": "Opening Autumn 2027 (announced Dec 2026)",
+      "priceRange": "Not listed",
+      "focus": "Quebec-based Strøm Group's first U.S. destination: a ~$40M transformation of the historic 1931 Lodge at St. Edward Park into an open-air Nordic thermotherapy sanctuary (reported to feature 15 thermal pools, cold plunges, and wood-fired saunas).",
+      "url": "https://strom.com/pages/our-projects",
+      "dateAdded": "2026-12-21",
+      "status": "Tracked"
+    },
+    {
+      "id": "coba-bathhouse-denver",
+      "name": "Coba Bathhouse",
+      "category": "Spas & Bathhouses",
+      "region": "US",
+      "location": "Downtown Denver, CO, USA (1339 Osage St)",
+      "dates": "Opening 2027 (Cobacita prototype pop-ups active now)",
+      "priceRange": "Not listed",
+      "focus": "One-acre, multi-building urban bathhouse under construction in Downtown Denver, billed by the operator to feature five sauna styles (dry heat, steam, silent, snow, solarium), mineral and float pools, cold tubs, heated stone slabs, a rain room, and a tea dojo.",
+      "url": "https://cobabathhouse.com/about/",
+      "dateAdded": "2026-12-21",
+      "status": "Tracked"
+    },
+    {
+      "id": "wellist-2027-miami",
+      "name": "Wellist 2027",
+      "category": "Parties, Dances & Events",
+      "region": "US",
+      "location": "Miami, FL, USA",
+      "dates": "Apr 12–18, 2027",
+      "priceRange": "Not listed",
+      "focus": "Annual city-wide Miami wellness week and industry forum (2027 theme: 'Convergence'), billed as convening global wellness leaders alongside lifestyle activations across Miami and the Wellies awards.",
+      "url": "https://www.wellistweek.com/",
+      "dateAdded": "2026-12-21",
+      "status": "Tracked"
+    },
+    {
+      "id": "ecstatic-dance-india-goa-2027",
+      "name": "Ecstatic Dance Festival India 2027",
+      "category": "Parties, Dances & Events",
+      "region": "Asia",
+      "location": "Morjim / Ashwem, Goa, India",
+      "dates": "Feb 20–21, 2027",
+      "priceRange": "21,855 INR (~$255)",
+      "focus": "Two-day alcohol-free, phone-free ecstatic dance and conscious clubbing festival in Goa by Ecstatic World, billed with international ecstatic DJs, movement meditation, wellness workshops, and ceremonies.",
+      "url": "https://ecstaticdance.org/dance/ecstatic-dance-festival-india-2027-goa/",
+      "dateAdded": "2026-12-21",
+      "status": "Tracked"
+    },
+    {
+      "id": "rosewood-calistoga-2027",
+      "name": "Rosewood Calistoga",
+      "category": "Retreats",
+      "region": "US",
+      "location": "Calistoga, Napa Valley, CA, USA",
+      "dates": "Opening early 2027; reservations open for arrivals from Apr 15, 2027",
+      "priceRange": "Not published",
+      "focus": "New 118-acre hillside estate (95 rooms and suites plus 20 private residences, per Rosewood's release as reported by The Traveler) with an Asaya spa that Rosewood describes as tending to movement, nutrition, ancient healing modalities and deep restoration; nature-first wellness getaway in Napa.",
+      "url": "https://www.rosewoodhotels.com/en/calistoga",
+      "dateAdded": "2026-12-28",
+      "status": "New"
+    },
+    {
+      "id": "rapid-sauna-san-diego",
+      "name": "RAPID Cold Plunge & Sauna",
+      "category": "Spas & Bathhouses",
+      "region": "US",
+      "location": "2990 Midway Dr, Suite A, San Diego, CA, USA",
+      "dates": "Opens Jan 1, 2027; daily 2–8 pm",
+      "priceRange": "Founding membership $249/mo ($299 public rate); day passes and 10-packs coming at opening",
+      "focus": "Members' contrast-therapy club with a center-heater Finnish sauna, an individual cold tub per guest, and German-style Aufguss sessions (per operator and SaunaNews).",
+      "url": "https://www.rapidcoldplunge.com/",
+      "dateAdded": "2026-12-28",
+      "status": "New"
+    },
+    {
+      "id": "sauna-jungle-arlington",
+      "name": "Sauna Jungle",
+      "category": "Spas & Bathhouses",
+      "region": "US",
+      "location": "5210 Wilson Blvd, Bluemont, Arlington, VA, USA",
+      "dates": "Targeting mid-January 2027 opening (pending final inspections)",
+      "priceRange": "$189/mo unlimited regular rate; founder rate was $130/mo; $30 friend pass",
+      "focus": "Neighborhood social Finnish sauna club with two large saunas (one silent), three cold plunges at 40/50/60°F, bucket showers and cool-down benches; reservation-only (per operator and SaunaNews).",
+      "url": "https://www.saunajungle.com/",
+      "dateAdded": "2026-12-28",
+      "status": "New"
+    },
+    {
+      "id": "bathhouse-berkeley-heights",
+      "name": "Bathhouse Berkeley Heights",
+      "category": "Spas & Bathhouses",
+      "region": "US",
+      "location": "700 District Dr, Suite E, Berkeley Heights, NJ, USA",
+      "dates": "Opened Nov 2026; daily 8 am–11:30 pm",
+      "priceRange": "Day pass $29–$59 by arrival time (no time limit)",
+      "focus": "NYC bathhouse brand's first New Jersey location: 20,000 sq ft over four levels with seven pools (three on a year-round roof deck), dry, infrared and steam rooms, a 50°F cold plunge and Aufguss included with day passes; 18+.",
+      "url": "https://bathhouse.com/berkeley-heights",
+      "dateAdded": "2026-12-28",
+      "status": "New"
+    },
+    {
+      "id": "nantucket-wellness-festival-2027",
+      "name": "Nantucket Wellness Festival 2027",
+      "category": "Parties, Dances & Events",
+      "region": "US",
+      "location": "Nantucket Dreamland, Nantucket, MA, USA",
+      "dates": "Jun 25–27, 2027",
+      "priceRange": "Early-bird full pass $495 through Dec 31, 2026 (regular $595)",
+      "focus": "Three-day island festival of movement classes, mindfulness workshops and main-stage talks, with a Friday opening-night panel and celebration and a build-your-own six-session Saturday.",
+      "url": "https://www.nantucketwellnessfestival.org/",
+      "dateAdded": "2026-12-28",
       "status": "New"
     }
   ]

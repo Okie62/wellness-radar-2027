@@ -177,5 +177,35 @@
     "alt": "Ecstatic Dance Festival India 2027, Feb 20–21 in Goa",
     "credit": "Ecstatic World / Ecstatic Dance (ecstaticdance.org)",
     "source": "https://ecstaticdance.org/dance/ecstatic-dance-festival-india-2027-goa/"
+  },
+  "rosewood-calistoga-2027": {
+    "cand": "rosewood-calistoga-2027.og",
+    "alt": "Calistoga destination image from Rosewood Calistoga's official site",
+    "credit": "Rosewood Hotels & Resorts (rosewoodhotels.com)",
+    "source": "https://www.rosewoodhotels.com/en/calistoga"
+  },
+  "rapid-sauna-san-diego": {
+    "cand": "rapid-sauna-san-diego.x0",
+    "alt": "Rendering of the cold plunge room planned at RAPID Cold Plunge & Sauna, San Diego",
+    "credit": "Rendering: RAPID, via SaunaNews",
+    "source": "https://www.saunanews.com/article/rapid-san-diego-finnish-sauna-cold-plunge-opens-january-1"
+  },
+  "sauna-jungle-arlington": {
+    "cand": "sauna-jungle-arlington.x0",
+    "alt": "Rendering of the saunas and cold plunges planned at Sauna Jungle, Arlington",
+    "credit": "Rendering: Sauna Jungle, via SaunaNews",
+    "source": "https://www.saunanews.com/article/sauna-jungle-arlington-founder-memberships-presale"
+  },
+  "bathhouse-berkeley-heights": {
+    "cand": "bathhouse-berkeley-heights.x0",
+    "alt": "Roof-deck pools at Bathhouse Berkeley Heights, New Jersey",
+    "credit": "Photo: Adrian Gaut / Bathhouse, via SaunaNews",
+    "source": "https://www.saunanews.com/article/bathhouse-berkeley-heights-new-jersey-prices-hours-pools"
+  },
+  "nantucket-wellness-festival-2027": {
+    "cand": "nantucket-wellness-festival-2027.x0",
+    "alt": "Yoga class at the Nantucket Wellness Festival",
+    "credit": "Nantucket Wellness Festival (nantucketwellnessfestival.org)",
+    "source": "https://www.nantucketwellnessfestival.org/nwf-tickets"
   }
 }
